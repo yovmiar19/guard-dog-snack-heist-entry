@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a/yovmiar19/guard-dog-snack-heist-entry/reward.svg)](https://make.fun/bounty/u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a)
 
 A single original, completely wordless comedy illustration generated with
-Python and Pillow. The world's worst guard dog — a big, dopey, proudly
+pure standard-library Python (no third-party packages). The world's worst guard dog — a big, dopey, proudly
 grinning brown dog in a plain navy guard cap — enthusiastically helps a smug
 little raccoon rob the kitchen: he pulls a red wagon overflowing with snack
 sacks while the raccoon rides on top, holding a giant chocolate-chip cookie
@@ -18,10 +18,9 @@ letters/numbers of any kind, and is staged to read clearly at thumbnail size.
 
 ## Run
 
-Requires Python 3 and Pillow:
+Requires only Python 3 (standard library):
 
 ```sh
-pip install Pillow
 python3 main.py
 ```
 
@@ -33,8 +32,9 @@ passed as an argument:
 python3 main.py path/to/entry.png
 ```
 
-The scene is drawn entirely with Pillow shapes at 2x supersampling and
-downscaled for smooth edges. No external assets or network access are used.
+The scene is drawn entirely with a small built-in scanline shape renderer
+at 2x supersampling, box-downscaled for smooth edges, and encoded as PNG
+with zlib. No external assets or network access are used.
 
 ## License
 
